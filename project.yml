@@ -1,0 +1,89 @@
+name: Streakly
+options:
+  bundleIdPrefix: com.anishguntreddi
+  deploymentTarget:
+    iOS: "18.0"
+  createIntermediateGroups: true
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    GENERATE_INFOPLIST_FILE: YES
+    CURRENT_PROJECT_VERSION: 1
+    MARKETING_VERSION: "1.0"
+    TARGETED_DEVICE_FAMILY: "1"
+    CODE_SIGN_STYLE: Automatic
+targets:
+  Streakly:
+    type: application
+    platform: iOS
+    sources:
+      - Streakly
+      - Shared
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.anishguntreddi.streakly
+        SWIFT_DEFAULT_ACTOR_ISOLATION: MainActor
+        SWIFT_APPROACHABLE_CONCURRENCY: YES
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
+    entitlements:
+      path: Streakly/Streakly.entitlements
+      properties:
+        com.apple.security.application-groups:
+          - group.com.anishguntreddi.streakly
+    dependencies:
+      - target: StreaklyWidget
+        embed: true
+  StreaklyWidget:
+    type: app-extension
+    platform: iOS
+    sources:
+      - StreaklyWidget
+      - Shared
+    info:
+      path: StreaklyWidget/Info.plist
+      properties:
+        CFBundleDisplayName: Streakly Habits
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.widgetkit-extension
+    entitlements:
+      path: StreaklyWidget/StreaklyWidget.entitlements
+      properties:
+        com.apple.security.application-groups:
+          - group.com.anishguntreddi.streakly
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.anishguntreddi.streakly.widgets
+        SKIP_INSTALL: YES
+  StreaklyTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - StreaklyTests
+    settings:
+      base:
+        SWIFT_DEFAULT_ACTOR_ISOLATION: MainActor
+        SWIFT_APPROACHABLE_CONCURRENCY: YES
+    dependencies:
+      - target: Streakly
+  StreaklyUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources:
+      - StreaklyUITests
+    dependencies:
+      - target: Streakly
+schemes:
+  Streakly:
+    build:
+      targets:
+        Streakly: all
+    run:
+      config: Debug
+    test:
+      config: Debug
+      targets:
+        - StreaklyTests
+        - StreaklyUITests

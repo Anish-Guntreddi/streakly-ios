@@ -1,0 +1,775 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		00E9D27C3735D139D5BBCB80 /* SeedData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2BB2CE60C4014E8A7634DFE2 /* SeedData.swift */; };
+		106DB3F27BADBA00A8627153 /* StreaklyWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = CDDD24A6EF640959617D8DDB /* StreaklyWidget.swift */; };
+		1E22FBA7AEE8017F7FEFBCA7 /* HabitServiceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA79C41881115984923C4AB5 /* HabitServiceTests.swift */; };
+		1F7C55924DC5B18143B54882 /* HabitReminders.swift in Sources */ = {isa = PBXBuildFile; fileRef = 33B833F880E7721688CD9E24 /* HabitReminders.swift */; };
+		2193DBDEB538774E4F232B21 /* TodayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0043F4261D4EBFC654138767 /* TodayView.swift */; };
+		274302809A97761BDFC1C38B /* Formatting.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1E98A80F668A92552500E0C0 /* Formatting.swift */; };
+		53D31B448AC6594BB27DB6CE /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 787FDBE44A262D40F7EFE6B3 /* Models.swift */; };
+		634F6724AF7FB2D8FA3E6FF0 /* SharedStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5350E11D16C9639F256E68B5 /* SharedStore.swift */; };
+		6360EDF51E8F897E9B2A7051 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C24C7270D5356B362A34DC71 /* SettingsView.swift */; };
+		6870F57A293ADF0E5C497F1F /* HabitDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 779B74CFA56B72AD03A731E5 /* HabitDetailView.swift */; };
+		6C48A78DA162B2A748665F8E /* StreakEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6684CA9B087C2BA02E52F190 /* StreakEngine.swift */; };
+		7CB5A3C818285E244558ABE7 /* HabitService.swift in Sources */ = {isa = PBXBuildFile; fileRef = D518EE46724186E283F0FF33 /* HabitService.swift */; };
+		7E7DD5092942BFD4DEED0AB4 /* StatsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0E1698C0164F483F000B8AB /* StatsView.swift */; };
+		8C0754E5CFE59BAD3D72B32E /* StreakEngineTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A958B7B57BD46E99CF2E7B9 /* StreakEngineTests.swift */; };
+		8D4DB562C1EAB3931BFBC02F /* StreaklyApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76C8517F156F0465A7EBDB98 /* StreaklyApp.swift */; };
+		9555FEB13A77893C75F8F082 /* StreakEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6684CA9B087C2BA02E52F190 /* StreakEngine.swift */; };
+		AD1D00F2A9A3D684F9EBF10C /* Formatting.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1E98A80F668A92552500E0C0 /* Formatting.swift */; };
+		BB2A398DAF065D11455CA177 /* HabitFormView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2CFC66FFCB2936A65A867E6A /* HabitFormView.swift */; };
+		BD67ECD59711E903BD7EB672 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 5BAC75B3B361436F33C239C7 /* Assets.xcassets */; };
+		C45B64F9B24266A89C81BA4B /* SharedStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5350E11D16C9639F256E68B5 /* SharedStore.swift */; };
+		C4CE4A0E19DFAE2EAB3F45F0 /* StreaklyWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = BEC57DF7BDBF07BB8FFD21D7 /* StreaklyWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		CBAE2872A72B8661C23F2AE5 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 787FDBE44A262D40F7EFE6B3 /* Models.swift */; };
+		DA634C311C917D45B13EC5F9 /* DailyReviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6A8BB091C3C0B37F235D712E /* DailyReviewView.swift */; };
+		DD14B0C4EC3EF6A9964DA574 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4B6C2927DA2085F4B0CCE49E /* ContentView.swift */; };
+		DD52C52CCF81A0D4A239EDE7 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0D13C047854F7D2E6CF341A3 /* RootView.swift */; };
+		E1B3CB6A817338B0A2F4F28B /* ScreenshotTour.swift in Sources */ = {isa = PBXBuildFile; fileRef = 390B14C9142CF375B795E78C /* ScreenshotTour.swift */; };
+		E23F1B9FAAF535CC1C2C1C86 /* SmokeUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F81FC27359230F4DC1184551 /* SmokeUITests.swift */; };
+		FA9DD1F2BE0A78B410DA37FD /* HabitService.swift in Sources */ = {isa = PBXBuildFile; fileRef = D518EE46724186E283F0FF33 /* HabitService.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		5747C26711F084570B8DBE7C /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 9CE17D13CAA9801970285A31 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 71CAA8C07C2D45A9CCEFDBD2;
+			remoteInfo = Streakly;
+		};
+		AF7697F683A76ED0CC0C0264 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 9CE17D13CAA9801970285A31 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 71CAA8C07C2D45A9CCEFDBD2;
+			remoteInfo = Streakly;
+		};
+		D5A0AC8923BEC744B36ED38C /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 9CE17D13CAA9801970285A31 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 28B79A148A3CB4A8DF66900F;
+			remoteInfo = StreaklyWidget;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		18FA69CA1B16C18CC40D9CE0 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				C4CE4A0E19DFAE2EAB3F45F0 /* StreaklyWidget.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		0043F4261D4EBFC654138767 /* TodayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodayView.swift; sourceTree = "<group>"; };
+		0A958B7B57BD46E99CF2E7B9 /* StreakEngineTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StreakEngineTests.swift; sourceTree = "<group>"; };
+		0D13C047854F7D2E6CF341A3 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		0E9E979D63C9AB729C5D7516 /* StreaklyWidget.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = StreaklyWidget.entitlements; sourceTree = "<group>"; };
+		1E98A80F668A92552500E0C0 /* Formatting.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Formatting.swift; sourceTree = "<group>"; };
+		2BB2CE60C4014E8A7634DFE2 /* SeedData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SeedData.swift; sourceTree = "<group>"; };
+		2CFC66FFCB2936A65A867E6A /* HabitFormView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HabitFormView.swift; sourceTree = "<group>"; };
+		2D8AD341498130F2DDB5C20A /* StreaklyUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = StreaklyUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		321D52ED24C0ECE2C9F88E04 /* StreaklyTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = StreaklyTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		33B833F880E7721688CD9E24 /* HabitReminders.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HabitReminders.swift; sourceTree = "<group>"; };
+		390B14C9142CF375B795E78C /* ScreenshotTour.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenshotTour.swift; sourceTree = "<group>"; };
+		4B6C2927DA2085F4B0CCE49E /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		5350E11D16C9639F256E68B5 /* SharedStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SharedStore.swift; sourceTree = "<group>"; };
+		5BAC75B3B361436F33C239C7 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		6684CA9B087C2BA02E52F190 /* StreakEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StreakEngine.swift; sourceTree = "<group>"; };
+		675F6485DE27CE28D790F60D /* Streakly.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Streakly.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		6A8BB091C3C0B37F235D712E /* DailyReviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DailyReviewView.swift; sourceTree = "<group>"; };
+		76C8517F156F0465A7EBDB98 /* StreaklyApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StreaklyApp.swift; sourceTree = "<group>"; };
+		779B74CFA56B72AD03A731E5 /* HabitDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HabitDetailView.swift; sourceTree = "<group>"; };
+		787FDBE44A262D40F7EFE6B3 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		BEC57DF7BDBF07BB8FFD21D7 /* StreaklyWidget.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = StreaklyWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		C0E1698C0164F483F000B8AB /* StatsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatsView.swift; sourceTree = "<group>"; };
+		C24C7270D5356B362A34DC71 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		CDDD24A6EF640959617D8DDB /* StreaklyWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StreaklyWidget.swift; sourceTree = "<group>"; };
+		D518EE46724186E283F0FF33 /* HabitService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HabitService.swift; sourceTree = "<group>"; };
+		F1CA06D1720707106F5524F2 /* Streakly.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Streakly.entitlements; sourceTree = "<group>"; };
+		F2867394021C1E8782A85359 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		F81FC27359230F4DC1184551 /* SmokeUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SmokeUITests.swift; sourceTree = "<group>"; };
+		FA79C41881115984923C4AB5 /* HabitServiceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HabitServiceTests.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		07500F6A700B430B9174B962 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				4B6C2927DA2085F4B0CCE49E /* ContentView.swift */,
+				0D13C047854F7D2E6CF341A3 /* RootView.swift */,
+				43A6F1D096FCB6867099E6FE /* Review */,
+				6D2E6FCEF166E7A5F90B1D2F /* Settings */,
+				CDEC4ED0C74F7BC92CC46949 /* Stats */,
+				4D87845E58F34FFEBF7AAB8B /* Today */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		36A96CB62A6A53F4B9E40597 = {
+			isa = PBXGroup;
+			children = (
+				6BF3FF705EF62EC3DD77CD5D /* Shared */,
+				D76A7EF4979F4415CD579B39 /* Streakly */,
+				A494723B540461437FF4D4F6 /* StreaklyTests */,
+				CC7139AE663F99FB6300FB44 /* StreaklyUITests */,
+				AF7A9B6477F70FC4BC5EEFDD /* StreaklyWidget */,
+				62BC15DB7AFA37E1B544CB25 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		43A6F1D096FCB6867099E6FE /* Review */ = {
+			isa = PBXGroup;
+			children = (
+				6A8BB091C3C0B37F235D712E /* DailyReviewView.swift */,
+			);
+			path = Review;
+			sourceTree = "<group>";
+		};
+		4D87845E58F34FFEBF7AAB8B /* Today */ = {
+			isa = PBXGroup;
+			children = (
+				779B74CFA56B72AD03A731E5 /* HabitDetailView.swift */,
+				2CFC66FFCB2936A65A867E6A /* HabitFormView.swift */,
+				0043F4261D4EBFC654138767 /* TodayView.swift */,
+			);
+			path = Today;
+			sourceTree = "<group>";
+		};
+		62BC15DB7AFA37E1B544CB25 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				675F6485DE27CE28D790F60D /* Streakly.app */,
+				321D52ED24C0ECE2C9F88E04 /* StreaklyTests.xctest */,
+				2D8AD341498130F2DDB5C20A /* StreaklyUITests.xctest */,
+				BEC57DF7BDBF07BB8FFD21D7 /* StreaklyWidget.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		6BF3FF705EF62EC3DD77CD5D /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				1E98A80F668A92552500E0C0 /* Formatting.swift */,
+				D518EE46724186E283F0FF33 /* HabitService.swift */,
+				787FDBE44A262D40F7EFE6B3 /* Models.swift */,
+				5350E11D16C9639F256E68B5 /* SharedStore.swift */,
+				6684CA9B087C2BA02E52F190 /* StreakEngine.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		6D2E6FCEF166E7A5F90B1D2F /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				C24C7270D5356B362A34DC71 /* SettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		9AE1CB086ACE2CAEBA6FE9B0 /* Support */ = {
+			isa = PBXGroup;
+			children = (
+				33B833F880E7721688CD9E24 /* HabitReminders.swift */,
+				2BB2CE60C4014E8A7634DFE2 /* SeedData.swift */,
+			);
+			path = Support;
+			sourceTree = "<group>";
+		};
+		A494723B540461437FF4D4F6 /* StreaklyTests */ = {
+			isa = PBXGroup;
+			children = (
+				FA79C41881115984923C4AB5 /* HabitServiceTests.swift */,
+				0A958B7B57BD46E99CF2E7B9 /* StreakEngineTests.swift */,
+			);
+			path = StreaklyTests;
+			sourceTree = "<group>";
+		};
+		AF7A9B6477F70FC4BC5EEFDD /* StreaklyWidget */ = {
+			isa = PBXGroup;
+			children = (
+				F2867394021C1E8782A85359 /* Info.plist */,
+				0E9E979D63C9AB729C5D7516 /* StreaklyWidget.entitlements */,
+				CDDD24A6EF640959617D8DDB /* StreaklyWidget.swift */,
+			);
+			path = StreaklyWidget;
+			sourceTree = "<group>";
+		};
+		CC7139AE663F99FB6300FB44 /* StreaklyUITests */ = {
+			isa = PBXGroup;
+			children = (
+				390B14C9142CF375B795E78C /* ScreenshotTour.swift */,
+				F81FC27359230F4DC1184551 /* SmokeUITests.swift */,
+			);
+			path = StreaklyUITests;
+			sourceTree = "<group>";
+		};
+		CDEC4ED0C74F7BC92CC46949 /* Stats */ = {
+			isa = PBXGroup;
+			children = (
+				C0E1698C0164F483F000B8AB /* StatsView.swift */,
+			);
+			path = Stats;
+			sourceTree = "<group>";
+		};
+		D76A7EF4979F4415CD579B39 /* Streakly */ = {
+			isa = PBXGroup;
+			children = (
+				5BAC75B3B361436F33C239C7 /* Assets.xcassets */,
+				F1CA06D1720707106F5524F2 /* Streakly.entitlements */,
+				76C8517F156F0465A7EBDB98 /* StreaklyApp.swift */,
+				9AE1CB086ACE2CAEBA6FE9B0 /* Support */,
+				07500F6A700B430B9174B962 /* Views */,
+			);
+			path = Streakly;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		28B79A148A3CB4A8DF66900F /* StreaklyWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E3B9ED4BDB36DBBAB26C2069 /* Build configuration list for PBXNativeTarget "StreaklyWidget" */;
+			buildPhases = (
+				FB9F7105ADEF7AB2B7848A0E /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = StreaklyWidget;
+			packageProductDependencies = (
+			);
+			productName = StreaklyWidget;
+			productReference = BEC57DF7BDBF07BB8FFD21D7 /* StreaklyWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		49425F8B7E7EC2DD1EC0B60A /* StreaklyTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0919CD0A907B5261F4724858 /* Build configuration list for PBXNativeTarget "StreaklyTests" */;
+			buildPhases = (
+				5B29592036E444DC6E07AFD2 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				14F1FD694BCB02B1B96C3421 /* PBXTargetDependency */,
+			);
+			name = StreaklyTests;
+			packageProductDependencies = (
+			);
+			productName = StreaklyTests;
+			productReference = 321D52ED24C0ECE2C9F88E04 /* StreaklyTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		71CAA8C07C2D45A9CCEFDBD2 /* Streakly */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 988FAB510F16EEC84F06814B /* Build configuration list for PBXNativeTarget "Streakly" */;
+			buildPhases = (
+				B110B58B170BA2358FC06DE8 /* Sources */,
+				1B0B6959519C46C9F09BBD9B /* Resources */,
+				18FA69CA1B16C18CC40D9CE0 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				392E60C45768522765953DBC /* PBXTargetDependency */,
+			);
+			name = Streakly;
+			packageProductDependencies = (
+			);
+			productName = Streakly;
+			productReference = 675F6485DE27CE28D790F60D /* Streakly.app */;
+			productType = "com.apple.product-type.application";
+		};
+		7CA080BEB182120841C656ED /* StreaklyUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 09A6E8FB25D1F81A4CFC7223 /* Build configuration list for PBXNativeTarget "StreaklyUITests" */;
+			buildPhases = (
+				36EB1E19CA00ECB831F11347 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				721E957256CFFE46AE6AA26C /* PBXTargetDependency */,
+			);
+			name = StreaklyUITests;
+			packageProductDependencies = (
+			);
+			productName = StreaklyUITests;
+			productReference = 2D8AD341498130F2DDB5C20A /* StreaklyUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		9CE17D13CAA9801970285A31 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					28B79A148A3CB4A8DF66900F = {
+						ProvisioningStyle = Automatic;
+					};
+					49425F8B7E7EC2DD1EC0B60A = {
+						ProvisioningStyle = Automatic;
+					};
+					71CAA8C07C2D45A9CCEFDBD2 = {
+						ProvisioningStyle = Automatic;
+					};
+					7CA080BEB182120841C656ED = {
+						ProvisioningStyle = Automatic;
+						TestTargetID = 71CAA8C07C2D45A9CCEFDBD2;
+					};
+				};
+			};
+			buildConfigurationList = 0614081DE965D20CEBF380A7 /* Build configuration list for PBXProject "Streakly" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 36A96CB62A6A53F4B9E40597;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 62BC15DB7AFA37E1B544CB25 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				71CAA8C07C2D45A9CCEFDBD2 /* Streakly */,
+				49425F8B7E7EC2DD1EC0B60A /* StreaklyTests */,
+				7CA080BEB182120841C656ED /* StreaklyUITests */,
+				28B79A148A3CB4A8DF66900F /* StreaklyWidget */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		1B0B6959519C46C9F09BBD9B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BD67ECD59711E903BD7EB672 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		36EB1E19CA00ECB831F11347 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E1B3CB6A817338B0A2F4F28B /* ScreenshotTour.swift in Sources */,
+				E23F1B9FAAF535CC1C2C1C86 /* SmokeUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5B29592036E444DC6E07AFD2 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1E22FBA7AEE8017F7FEFBCA7 /* HabitServiceTests.swift in Sources */,
+				8C0754E5CFE59BAD3D72B32E /* StreakEngineTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B110B58B170BA2358FC06DE8 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DD14B0C4EC3EF6A9964DA574 /* ContentView.swift in Sources */,
+				DA634C311C917D45B13EC5F9 /* DailyReviewView.swift in Sources */,
+				274302809A97761BDFC1C38B /* Formatting.swift in Sources */,
+				6870F57A293ADF0E5C497F1F /* HabitDetailView.swift in Sources */,
+				BB2A398DAF065D11455CA177 /* HabitFormView.swift in Sources */,
+				1F7C55924DC5B18143B54882 /* HabitReminders.swift in Sources */,
+				7CB5A3C818285E244558ABE7 /* HabitService.swift in Sources */,
+				53D31B448AC6594BB27DB6CE /* Models.swift in Sources */,
+				DD52C52CCF81A0D4A239EDE7 /* RootView.swift in Sources */,
+				00E9D27C3735D139D5BBCB80 /* SeedData.swift in Sources */,
+				6360EDF51E8F897E9B2A7051 /* SettingsView.swift in Sources */,
+				C45B64F9B24266A89C81BA4B /* SharedStore.swift in Sources */,
+				7E7DD5092942BFD4DEED0AB4 /* StatsView.swift in Sources */,
+				6C48A78DA162B2A748665F8E /* StreakEngine.swift in Sources */,
+				8D4DB562C1EAB3931BFBC02F /* StreaklyApp.swift in Sources */,
+				2193DBDEB538774E4F232B21 /* TodayView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FB9F7105ADEF7AB2B7848A0E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AD1D00F2A9A3D684F9EBF10C /* Formatting.swift in Sources */,
+				FA9DD1F2BE0A78B410DA37FD /* HabitService.swift in Sources */,
+				CBAE2872A72B8661C23F2AE5 /* Models.swift in Sources */,
+				634F6724AF7FB2D8FA3E6FF0 /* SharedStore.swift in Sources */,
+				9555FEB13A77893C75F8F082 /* StreakEngine.swift in Sources */,
+				106DB3F27BADBA00A8627153 /* StreaklyWidget.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		14F1FD694BCB02B1B96C3421 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 71CAA8C07C2D45A9CCEFDBD2 /* Streakly */;
+			targetProxy = AF7697F683A76ED0CC0C0264 /* PBXContainerItemProxy */;
+		};
+		392E60C45768522765953DBC /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 28B79A148A3CB4A8DF66900F /* StreaklyWidget */;
+			targetProxy = D5A0AC8923BEC744B36ED38C /* PBXContainerItemProxy */;
+		};
+		721E957256CFFE46AE6AA26C /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 71CAA8C07C2D45A9CCEFDBD2 /* Streakly */;
+			targetProxy = 5747C26711F084570B8DBE7C /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		2BDD0B909B19AC71F7313E96 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = StreaklyWidget/StreaklyWidget.entitlements;
+				INFOPLIST_FILE = StreaklyWidget/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.anishguntreddi.streakly.widgets;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		3F4C88090A233A698E3BB355 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.anishguntreddi.StreaklyTests;
+				SDKROOT = iphoneos;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Streakly.app/Streakly";
+			};
+			name = Release;
+		};
+		990D6BA4CC9BDF08DC7439C8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.anishguntreddi.StreaklyUITests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Streakly;
+			};
+			name = Debug;
+		};
+		9B1E992A90DC89EC68CB3B0F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Streakly/Streakly.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.anishguntreddi.streakly;
+				SDKROOT = iphoneos;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		A23FA09C0BB06BF344DAF721 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.anishguntreddi.StreaklyUITests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Streakly;
+			};
+			name = Release;
+		};
+		A3C00CA0FBA60BDD94D4A261 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.anishguntreddi.StreaklyTests;
+				SDKROOT = iphoneos;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Streakly.app/Streakly";
+			};
+			name = Debug;
+		};
+		E5A1BCBB62FF4AE5C205EED3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = StreaklyWidget/StreaklyWidget.entitlements;
+				INFOPLIST_FILE = StreaklyWidget/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.anishguntreddi.streakly.widgets;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		E7E253E752B391C33929AA8E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		F0516FB320547E526D79BA5A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		F269BE6C2D168BEFE006D93D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Streakly/Streakly.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.anishguntreddi.streakly;
+				SDKROOT = iphoneos;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		0614081DE965D20CEBF380A7 /* Build configuration list for PBXProject "Streakly" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E7E253E752B391C33929AA8E /* Debug */,
+				F0516FB320547E526D79BA5A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		0919CD0A907B5261F4724858 /* Build configuration list for PBXNativeTarget "StreaklyTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A3C00CA0FBA60BDD94D4A261 /* Debug */,
+				3F4C88090A233A698E3BB355 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		09A6E8FB25D1F81A4CFC7223 /* Build configuration list for PBXNativeTarget "StreaklyUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				990D6BA4CC9BDF08DC7439C8 /* Debug */,
+				A23FA09C0BB06BF344DAF721 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		988FAB510F16EEC84F06814B /* Build configuration list for PBXNativeTarget "Streakly" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F269BE6C2D168BEFE006D93D /* Debug */,
+				9B1E992A90DC89EC68CB3B0F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		E3B9ED4BDB36DBBAB26C2069 /* Build configuration list for PBXNativeTarget "StreaklyWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2BDD0B909B19AC71F7313E96 /* Debug */,
+				E5A1BCBB62FF4AE5C205EED3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 9CE17D13CAA9801970285A31 /* Project object */;
+}
